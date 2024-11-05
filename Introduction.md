@@ -1,5 +1,3 @@
-# Introduction
-
 _If you're already familiar with SQL and/or PostgreSQL, feel free to skip this part._
 
 Before diving into the workshop, let's cover some ground on exactly what SQL and PostgreSQL are.
