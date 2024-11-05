@@ -29,6 +29,6 @@ SQL databases store data in rows and columns and use unique IDs to model relatio
 Think of PostgreSQL like a **supercharged filing cabinet** that stores not only files but also has the ability to process and analyze the data in powerful ways.
 
 
-## In summary:
+## Summary
 - **SQL** is the language you use to talk to a relational database.
 - **PostgreSQL** is an open-source software that manages data and allows you to interact with it using SQL.
