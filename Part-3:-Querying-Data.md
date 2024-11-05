@@ -60,3 +60,13 @@ You can uses `AND` and `OR` to join multiple conditions.
 Write and run some queries to retrieve the following information:
 - Customer name and date for all laptop purchases.
 - Customer name and product name for all purchases before October 13, 2024 and greater than or equal to $1000.
+
+## The `DISTINCT` Keyword
+
+Querying with `DISTINCT` returns all occurrences of a value in a column with no duplicates. Read more on it [here](https://www.w3schools.com/postgresql/postgresql_select_distinct.php).
+
+**On your own:**
+
+Write and run some queries to retrieve the following information:
+- Names of all of the customers who have made a purchase.
+- Number of different products being sold.
