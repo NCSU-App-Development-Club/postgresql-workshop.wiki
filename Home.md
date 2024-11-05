@@ -4,7 +4,7 @@ In this workshop, you will learn how to work with PostgreSQL - an open source RD
 
 This workshop is split into three parts:
 - [Part 1: Creating Tables and Inserting Data](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-1:-Creating-Tables-and-Inserting-Data)
-- [Part 2: Querying Data](https://github.com/NCSU-App-Development-Club/react-native-workshop-1/wiki/Part-2:-Integrating-Gluestack-UI)
-- [Part 3: Relationships](https://github.com/NCSU-App-Development-Club/react-native-workshop-1/wiki/Part-3:-Final-Touches)
+- [Part 2: Querying Data](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-2:-Querying-Data)
+- [Part 3: Relationships](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-3:-Relationships)
 
 If you get stuck on anything, feel free to ask me or a teammate for help.
