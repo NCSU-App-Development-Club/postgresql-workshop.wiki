@@ -70,3 +70,16 @@ Querying with `DISTINCT` returns all occurrences of a value in a column with no 
 Write and run some queries to retrieve the following information:
 - Names of all of the customers who have made a purchase.
 - Number of different products being sold.
+
+## Aggregations
+
+Aggregations in PostgreSQL include `COUNT()`, `SUM()`, `MIN()`, `MAX()`, and `AVG()`. You can find docs for them [here](https://www.w3schools.com/postgresql/postgresql_count.php).
+
+**On your own:**
+
+Write and run some queries to retrieve the following information:
+- Total cost of purchases made by Bob Smith.
+- Average cost of purchases before October 14, 2024.
+- Total number of purchases made on of after October 14, 2024.
+- Minimum cost of a purchase made by Eve Davis.
+- Maximum cost of a purchase made by Alice Johnson.
