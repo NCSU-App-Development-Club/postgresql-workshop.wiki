@@ -69,7 +69,7 @@ Indexes:
 
 Now that you have a table created, let's run some commands to insert data into the table. You can find a tutorial for this [here](https://www.w3schools.com/postgresql/postgresql_insert_into.php).
 
-Write 5 `INSERT` statements to insert 5 different customers into your customers table. This much easier if you write your queries in a text editor and copy them in, as opposed to typing the queries directly into your shell. After running each `INSERT` statement, you should get the following output:
+Write 10 `INSERT` statements to insert 10 different customers into your customers table. This much easier if you write your queries in a text editor and copy them in, as opposed to typing the queries directly into your shell. After running each `INSERT` statement, you should get the following output:
 ```
 INSERT 0 1
 ```
