@@ -4,7 +4,7 @@ In this workshop, you will learn how to work with PostgreSQL - an open source RD
 
 This workshop is split into three parts:
 - [Introduction](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Introduction)
-- [Part 1: Creating Tables and Inserting Data](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-1:-Creating-Tables-and-Inserting-Data)
+- [Part 1: Poking Around](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-1:-Poking-Around-in-PostgreSQL)
 - [Part 2: Querying Data](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-2:-Querying-Data)
 - [Part 3: Relationships](https://github.com/NCSU-App-Development-Club/postgresql-workshop/wiki/Part-3:-Relationships)
 
